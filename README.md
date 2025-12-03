@@ -21,4 +21,4 @@ I am a Frontend Developer and Game Creator. I bridge the gap between web interfa
 * Refining **Web UI** aesthetics.
 * Making **web tools**
 
-[Twitter](x.com/matrixalter05)
+[Twitter](https://x.com/matrixalter05)
